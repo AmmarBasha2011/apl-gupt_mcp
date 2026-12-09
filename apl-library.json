@@ -1,20 +1,20 @@
 {
-  "name": "gupt_mcp",
-  "package": "gupt-mcp",
-  "version": "1.0.0",
-  "title": "مكتبة gupt_mcp — مكتبة gupt_mcp للغة APL للغة APL",
-  "description": "مكتبة gupt_mcp للغة APL. كلمات عربية للغة APL تلف حزمة gupt_mcp.",
-  "entry": "gupt_mcp_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gupt-mcp"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gupt_mcp"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gupt_mcp"
+ "name": "gupt_mcp",
+ "package": "gupt-mcp",
+ "version": "1.0.0",
+ "title": "مكتبة gupt_mcp للغة APL",
+ "description": "مكتبة gupt_mcp للغة APL. كلمات عربية للغة APL تلف حزمة gupt_mcp.",
+ "entry": "gupt_mcp_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gupt-mcp"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gupt_mcp"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gupt_mcp"
 }
